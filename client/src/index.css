@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+
+.popUp{
+  max-width: 500px
+}
+
+/* This ensures the Form popup looks just like the View popup */
+.entry-form {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  padding: 20px;
+  /* padding: 0; We will use a header and a content div for better spacing */
+  background: white;
+  max-height: 450px;
+  overflow-y: auto;
+}
+
+.form-header {
+  background: #f8f9fa;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.form-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.form-content {
+  padding: 20px; /* This gives it the "not congested" feel */
+  display: flex;
+  flex-direction: column;
+}
+
+.entry-form label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 5px;
+  margin-top: 15px;
+}
+
+.entry-form label:first-child {
+  margin-top: 0;
+}
+
+.entry-form input, 
+.entry-form textarea {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fafafa;
+  font-size: 0.9rem;
+}
+
+.entry-form input:focus {
+  outline: none;
+  border-color: #ffc107;
+  background: white;
+}
+
+.entry-form button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.entry-form button:active {
+  transform: scale(0.98);
+}
+
+
+/* Remove default padding so image can be full-width */
+.maplibregl-popup-content {
+
+  padding: 15px !important;
+
+  border-radius: 8px !important;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2) !important;
+
+}
+
+.entry-popup {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.popup-image-container img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover; /* Ensures image isn't squashed */
+  display: block;
+}
+
+.popup-content {
+  padding: 20px;
+  text-align: center; /* Centers the title and text as requested */
+}
+
+.popup-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+}
+
+.rating-display {
+  color: #ffc107; /* Gold color for stars */
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.popup-comments {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 10px 0;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.popup-description {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.popup-footer {
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+}
+
+.popup-footer small {
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.7rem;
+}
+
+/* Make the close button cleaner */
+.maplibregl-popup-close-button {
+  background: rgba(255, 255, 255, 0.8) !important;
+  border-radius: 50% !important;
+  width: 24px;
+  height: 24px;
+  margin: 8px;
+  color: #000 !important;
+  font-size: 16px !important;
+}
+
+.popUp{
+  padding: 20px;
+}
